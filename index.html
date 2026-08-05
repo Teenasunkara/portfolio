@@ -1,69 +1,136 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
-  <title>Teena Sunkara</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teena Sunkara — Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Teena Sunkara, a full-stack developer specializing in Svelte, .NET, and SQL Server.">
   <link rel="stylesheet" href="css/styles.css">
-  <link href="https://fonts.googleapis.com/css?family=Merriweather|Montserrat|Sacramento" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.ico">
 </head>
 
 <body>
-  <div class="top-container">
-    <img class="top-cloud" src="images/cloud.png" alt="cloud">
-    <div class="title-text">
-      <h1>I'm Teena Sunkara.</h1>
-      <h2>a <span class="pro">pro</span>grammer.</h2>
-    </div>
-    <img class="bottom-cloud" src="images/cloud.png" alt="cloud">
-    <img class="mountain" src="images/mountain.png" alt="mountain-img">
-  </div>
 
-  <div class="middle-container">
-    <div class="profile">
-      <img height="150" src="images/Teena.png.png" alt="Teena-Img">
-      <h2>Hello.</h2>
-      <p class="intro">I am a full stack developer, I have a strong background in both backend and frontend development. I continuously stay updated with the latest industry trends to deliver high-quality solutions."   </div>
-    <hr>
-    <div class="skills">
-      <h2>My Skills.</h2>
-      <div class="skill-row">
-        <img class="code-img" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmk2dmJnaTl0N3Y1OHN6NGV6bWM5YW5reHozZTh4dHpjdmh4d3lzOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.webp" alt="code-img">
+  <header class="navbar">
+    <a class="nav-logo" href="#top">Teena Sunkara</a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-        <h3>Programming Languages</h3>
-        <P>I’m a frontend-driven full-stack developer who builds modern CRM systems, scalable web applications, and high-converting landing pages.
-           I specialize in Svelte, .NET, and SQL Server, with hands-on experience migrating legacy applications, optimizing performance for large datasets, and creating clean, intuitive user interfaces.
-          I also have hands-on experience customizing GoHighLevel funnels, workflows, and landing pages, as well as managing Codemagic CI/CD pipelines for automated mobile app builds and deployments.</P>
-        <p> I have gained a wealth of experience designing and developing web applications.</p>
-
+  <main>
+    <section id="top" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Hi, my name is</p>
+        <h1>Teena Sunkara</h1>
+        <h2>Full-Stack Developer</h2>
+        <p class="hero-text">
+          I build modern CRM systems, scalable web applications, and lead migrations of legacy Razor/CSHTML
+          views to Svelte — specializing in Svelte, .NET, and SQL Server.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Get In Touch</a>
+          <a class="btn btn-outline" href="https://github.com/Teenasunkara/Weather_forecast" target="_blank" rel="noopener">View GitHub</a>
+        </div>
       </div>
-      <div class="skill-row">
-        <img class="grad-img" src="images/grad.png" alt="grad-img">
-
-        <h3>EDUCATIONAL DETAILS</h3>
-        <p>Bachelor of Technology in Electronics and Communication Engineering|India|2019.</p>
-        <p>Master of Science in Information systems and Technology-3.8 GPA|USA|2023.</p>
+      <div class="hero-photo">
+        <img src="images/Photo.jpg" alt="Portrait of Teena Sunkara">
       </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <p>
+          I'm a frontend-driven full-stack developer with a strong background in both backend and
+          frontend development. I specialize in Svelte, .NET, and SQL Server, with hands-on experience
+          migrating legacy applications, optimizing performance for large datasets, and building clean,
+          intuitive user interfaces.
+        </p>
+        <p>
+          I also have experience customizing GoHighLevel funnels, workflows, and landing pages, as well
+          as managing Codemagic CI/CD pipelines for automated mobile app builds and deployments. I
+          continuously stay current with industry trends to deliver high-quality solutions.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <h2 class="section-title">Skills &amp; Expertise</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Development</h3>
+          <div class="tag-list">
+            <span class="tag">Svelte</span>
+            <span class="tag">.NET</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML &amp; CSS</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>CRM &amp; Automation</h3>
+          <div class="tag-list">
+            <span class="tag">GoHighLevel Funnels</span>
+            <span class="tag">Workflow Automation</span>
+            <span class="tag">Landing Pages</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>DevOps &amp; Tooling</h3>
+          <div class="tag-list">
+            <span class="tag">Codemagic CI/CD</span>
+            <span class="tag">Legacy App Migration</span>
+            <span class="tag">Performance Optimization</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="education-list">
+        <div class="education-card">
+          <img class="education-icon" src="images/grad.png" alt="" />
+          <div>
+            <h3>Master of Science in Information Systems and Technology</h3>
+            <p class="education-meta">United States · 2023 · GPA 3.8</p>
+          </div>
+        </div>
+        <div class="education-card">
+          <img class="education-icon" src="images/grad.png" alt="" />
+          <div>
+            <h3>Bachelor of Technology in Electronics and Communication Engineering</h3>
+            <p class="education-meta">India · 2019</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt contact">
+      <h2 class="section-title">Let's Work Together</h2>
+      <p class="contact-text">
+        I'm always open to discussing new projects and opportunities. Feel free to reach out.
+      </p>
+      <a class="btn btn-primary" href="mailto:teena.sunkara@gmail.com">Contact Me</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a class="footer-link" href="mailto:teena.sunkara@gmail.com">Email</a>
+      <a class="footer-link" href="https://github.com/Teenasunkara/Weather_forecast" target="_blank" rel="noopener">GitHub</a>
+      <a class="footer-link" href="https://weather-app-two-orcin-93.vercel.app/" target="_blank" rel="noopener">Website</a>
     </div>
-    <hr>
-    <div class="contact-me">
-      <h2>Get In Touch</h2>
-      <h3>If you love Chicken as much as I do.</h3>
-      <p class="contact-message">Chicken as much as I do? Let's talk about how awesome they are! We can code while we eat Chicken Biryani!</p>
-      <a class="btn" href="mailto:teena.sunkara@gmail.com">CONTACT ME</a>
-    </div>
-  </div>
+    <p class="copyright">&copy; 2026 Teena Sunkara. All rights reserved.</p>
+  </footer>
 
-
-  <div class="bottom-container">
-    <a class="footer-link" href="mailto:teena.sunkara@gmail.com">Email</a>
-    <a class="footer-link" href="https://github.com/Teenasunkara/Weather_forecast">GitHub</a>
-    <a class="footer-link" href="https://weather-app-two-orcin-93.vercel.app/">Website</a>
-    
-
-    
-  </div>
 </body>
 
 </html>
